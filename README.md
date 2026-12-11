@@ -51,7 +51,7 @@ Raw downloads were reshaped into eight clean tables. Every step is recorded in [
 
 ## Analysis
 
-- **SQL:** one query block per question in [`sql/06_analysis.sql`](sql/06_analysis.sql), using medians for prices and field-study records only for causes, stages and storage.
+- **SQL:** one query block per question in [`sql/analysis.sql`](sql/analysis.sql), using medians for prices and field-study records only for causes, stages and storage.
 - **Power BI:** a small star-style model (crop, year and state dimensions), DAX measures for production, loss, loss value, price premium and fuel, and a what-if slider for a loss-reduction target.
 
 ## Recommendations
@@ -107,11 +107,10 @@ farm-to-market-loss-intelligence/
 │   └── Where Losses Happen.png
 │
 └── sql/
-    ├── 01_create_tables.sql
-    ├── 02_load_data.sql
-    ├── 03_verify.sql
-    ├── 05_insert_fuel_prices.sql
-    └── 06_analysis.sql
+    ├── create_tables.sql
+    ├── load_data.sql
+    ├── verify.sql
+    └── analysis.sql
 ```
 ## How to Reproduce
 
