@@ -16,15 +16,10 @@ Nigeria's four main cereals lose an estimated **12.8%** of their harvest on aver
 - **Prices:** in 2022 retail (₦240.0/kg) was only 5.4% above wholesale (₦227.7/kg).
 - **Prize:** a 20% cut in losses would be worth about ₦211 billion a year.
 
-## Dashboard
-
-| Overview | Where Losses Happen |
-| --- | --- |
-| ![Overview](images/Overview_farm_to_market.png) | ![Where Losses Happen](images/Where_Losses_Happen.png) |
-
-| Prices & Transport | Economic Impact |
-| --- | --- |
-| ![Prices and Transport](images/Price__Transport.png) | ![Economic Impact](images/Economic_Impact.png) |
+![Overview](images/Overview%20farm%20to%20market.png)
+![Where Losses Happen](images/Where%20Losses%20Happen.png)
+![Prices and Transport](images/Price%20%26%20Transport.png)
+![Economic Impact](images/Economic%20Impact.png)
 
 ## Project Overview
 
@@ -81,16 +76,45 @@ Full write-up: [`docs/Case_Study.pdf`](docs/Case_Study.pdf)
 
 ## Repository Structure
 
-```
+```text
+farm-to-market-loss-intelligence/
+│
 ├── README.md
-├── images/       dashboard pages and raw-vs-clean pictures
-├── dashboard/    Power BI file (.pbix), PDF export, theme
-├── docs/         case study
-├── data/raw/     downloaded source files
-├── data/clean/   cleaned tables and cleaning log
-└── sql/          table creation, loading, checks, analysis
+│
+├── data/
+│   ├── Farm_to_Market_Cleaned_Data (1).xlsx
+│   ├── aphlis_stage_losses.csv
+│   ├── aphlis_state_losses.csv
+│   ├── cleaning_log.csv
+│   ├── fao_loss_records.csv
+│   ├── fuel_prices.csv
+│   ├── markets.csv
+│   ├── prices.csv
+│   ├── production.csv
+│   └── states.csv
+│
+├── dashboard/
+│   ├── Farm-to-Market Loss Intelligence.pbix
+│   ├── Farm-to-Market Loss Intelligence.pdf
+│   └── Farm_to_Market_Green_Dashboard.json
+│
+├── docs/
+│   └── Farm-to-Market Loss Intelligence Nigerian Cereals - Case Study.docx
+│
+├── images/
+│   ├── Economic Impact.png
+│   ├── Overview farm to market.png
+│   ├── Price & Transport.png
+│   └── Where Losses Happen.png
+│
+└── sql/
+    ├── 01_create_tables.sql
+    ├── 02_load_data.sql
+    ├── 03_verify.sql
+    ├── 04_insert_prices.sql
+    ├── 05_insert_fuel_prices.sql
+    └── 06_analysis.sql
 ```
-
 ## How to Reproduce
 
 1. Create a PostgreSQL database called `farm_to_market`.
