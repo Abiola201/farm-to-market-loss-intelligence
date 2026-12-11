@@ -14,7 +14,7 @@ Nigeria's four main cereals lose an estimated **12.8%** of their harvest on aver
 - **Biggest stage:** harvesting and field drying is the largest modelled loss for all four crops (3.5% to 6.4%).
 - **Storage:** 46 of 121 field loss measurements come from storage. Median loss was 0.5% in improved bags (5 records) against 8.5% in granaries and 10.0% in rooms. Samples are small, so this is a signal, not proof.
 - **Prices:** in 2022 retail (₦240.0/kg) was only 5.4% above wholesale (₦227.7/kg).
-- **Prize:** a 20% cut in losses would be worth about ₦211 billion a year.
+- **Potential savings:** a 20% reduction in losses could be worth about ₦211 billion a year.
 
 ![Overview](images/Overview%20farm%20to%20market.png)
 ![Where Losses Happen](images/Where%20Losses%20Happen.png)
