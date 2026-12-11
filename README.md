@@ -119,7 +119,7 @@ farm-to-market-loss-intelligence/
 
 1. Create a PostgreSQL database called `farm_to_market`.
 2. Run the SQL scripts in the correct order, following the instructions in each script.
-3. Open `dashboard/Farm_to_Market_Loss_Intelligence.pbix` in Power BI Desktop. The data is stored in the file; to refresh from your own database, point the queries at `farm_to_market`.
+3. Open `dashboard/Farm-to-Market%20Loss%20Intelligence.pbix` in Power BI Desktop. The data is stored in the file; to refresh from your own database, point the queries at `farm_to_market`.
 
 ## Author
 
