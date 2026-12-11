@@ -72,7 +72,7 @@ Raw downloads were reshaped into eight clean tables. Every step is recorded in [
 - Prices are medians across markets, not like-for-like mark-ups. Rice value is indicative (paddy-equivalent loss, milled-rice price).
 - Fuel prices are a proxy for transport cost; no freight, farmgate or distance data exist.
 
-Full write-up: Full write-up:Full write-up: [`Farm-to-Market Loss Intelligence Nigerian Cereals - Case Study.docx`](docs/Farm-to-Market%20Loss%20Intelligence%20Nigerian%20Cereals%20-%20Case%20Study.docx).
+Full write-up: [`Farm-to-Market Loss Intelligence Nigerian Cereals - Case Study.docx`](docs/Farm-to-Market%20Loss%20Intelligence%20Nigerian%20Cereals%20-%20Case%20Study.docx).
 
 ## Repository Structure
 
