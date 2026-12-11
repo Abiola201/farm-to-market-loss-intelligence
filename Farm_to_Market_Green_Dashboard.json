@@ -1,0 +1,35 @@
+{
+  "name": "Farm to Market Green Dashboard",
+  "dataColors": ["#E0A81F", "#2E8B3E", "#B5532F", "#8B6B3E", "#8DC48F", "#1E5B34", "#3E8FA8", "#D2493A"],
+  "background": "#F4FAF5",
+  "foreground": "#1E3A28",
+  "tableAccent": "#2E8B3E",
+  "good": "#2E8B3E",
+  "neutral": "#E0A81F",
+  "bad": "#D2493A",
+  "maximum": "#1E5B34",
+  "center": "#8DC48F",
+  "minimum": "#E6F2E7",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#1E5B34" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1E3A28" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1E3A28" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#4F6B57" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#F4FAF5" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#D3E8D6" } }, "radius": 14 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#9DBFA3" } }, "transparency": 70, "position": "Outer", "preset": "BottomRight" }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#1E3A28" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold" }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#CFE8D3" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#CFE8D3" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

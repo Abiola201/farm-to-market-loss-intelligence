@@ -1,0 +1,119 @@
+market_id,market,state,lga,latitude,longitude,zone
+1037,Illela (CBM),Sokoto,Gada,13.64,5.28,North West
+1038,Jibia (CBM),Katsina,Jibia,13.08,7.24,North West
+1039,Mai Adoua (CBM),Katsina,Mai'Adua,13.18,8.23,North West
+1040,Damassack (CBM),Borno,Mobbar,13.01,12.56,North East
+1041,Mai Gatari (CBM),Jigawa,Maigatari,12.78,9.44,North West
+1967,Aba,Abia,Oboma Ngwa,5.15,7.36,South East
+1968,Biu,Borno,Biu,10.61,12.19,North East
+1969,Damaturu,Yobe,Damaturu,11.74,11.96,North East
+1970,Dandume,Katsina,Dandume,11.42,7.2,North West
+1971,Giwa,Kaduna,Giwa,11.28,7.42,North West
+1972,Gombe,Gombe,Akko,10.28,11.17,North East
+1973,Gujungu,Jigawa,Kaugama,12.36,9.58,North West
+1974,Gwandu,Kebbi,Gwandu,12.49,4.64,North West
+1975,Ibadan,Oyo,Ibadan North,7.4,3.92,South West
+1976,Dawanau,Kano,Dawakin Tofa,12.09,8.43,North West
+1977,Kaura Namoda,Zamfara,Kaura Namoda,12.6,6.59,North West
+1978,Lagos,Lagos,Kosofe,6.61,3.4,South West
+1979,Maiduguri,Borno,Maiduguri,11.83,13.15,North East
+1980,Mubi,Adamawa,Hong,10.27,13.26,North East
+1981,Potiskum,Yobe,Potiskum,11.71,11.08,North East
+1982,Saminaka,Kaduna,Lere,10.42,8.68,North West
+2384,Budum,Borno,Maiduguri,11.85,13.16,North East
+2385,Baga Road,Borno,Konduga,11.87,13.12,North East
+2386,Bullunkutu,Borno,Konduga,11.83,13.09,North East
+2387,Nguru,Yobe,Nguru,12.87,10.45,North East
+2388,Bade (Gashua),Yobe,Karasuwa,12.87,11.04,North East
+2389,Yusufari,Yobe,Yusufari,13.06,11.17,North East
+2390,Gujba (Buni Yadi),Yobe,Gujba,11.29,12.0,North East
+2391,Damaturu (Sunday Market),Yobe,Damaturu,11.74,11.96,North East
+2392,Yunusari,Yobe,Yunusari,13.15,11.54,North East
+2393,Geidam,Yobe,Geidam,12.89,11.92,North East
+2394,Abba Gamaram,Borno,Konduga,11.86,13.15,North East
+2395,Custom,Borno,Maiduguri,11.85,13.17,North East
+2396,Kusawam Shanu,Borno,Maiduguri,11.86,13.18,North East
+2397,Monday,Borno,Maiduguri,11.83,13.15,North East
+2398,Tashan Bama,Borno,Maiduguri,11.81,13.18,North East
+2399,Jakusko,Yobe,Jakusko,12.2,10.88,North East
+2400,Gulani (Tettaba),Yobe,Gulani,10.81,11.73,North East
+2401,Bursari,Yobe,Borsari,12.5,11.5,North East
+3073,Bolori Stores,Borno,Konduga,11.85,13.14,North East
+3165,Kasuwan Duya Market,Borno,Konduga,11.82,13.12,North East
+3168,Jakana,Borno,Konduga,11.66,13.42,North East
+3169,Ngala,Borno,Ngala,12.37,14.22,North East
+3170,Tudun Saibu,Kaduna,Soba,11.03,7.91,North West
+3171,Monguno,Borno,Guzamala,12.67,13.62,North East
+3172,Guyuk,Gombe,Balanga,9.82,11.94,North East
+3173,Konduga,Borno,Konduga,11.66,13.42,North East
+3174,Magumeri Central,Borno,Magumeri,12.11,12.83,North East
+3175,Madagali,Adamawa,Madagali,10.89,13.63,North East
+3176,Briyel,Borno,Bayo,10.37,11.67,North East
+3177,Damboa,Borno,Damboa,11.16,12.76,North East
+3178,Benishiek,Borno,Kaga,11.81,12.5,North East
+3179,Fufore,Adamawa,Yola South,9.2,12.71,North East
+3180,Yan Doya,Borno,Maiduguri,11.86,13.19,North East
+3181,Bakori Grains,Katsina,Bakori,11.57,7.43,North West
+3182,Ngalang,Adamawa,Numan,9.46,12.03,North East
+3183,Kwaya,Borno,Bayo,10.5,11.84,North East
+3184,Kashuwan Shanu,Borno,Maiduguri,11.86,13.18,North East
+3186,Old,Adamawa,Demsa,9.26,12.42,North East
+3187,Ganye New,Adamawa,Ganye,8.44,12.05,North East
+3188,Michika,Adamawa,Michika,10.57,13.53,North East
+3189,Gwoza Central,Borno,Gwoza,11.09,13.7,North East
+3190,Ngurore,Adamawa,Demsa,9.29,12.24,North East
+3191,Uba,Borno,Askira,10.46,13.22,North East
+3192,Dikwa Central,Borno,Mafa,12.04,13.91,North East
+3193,Gamboru,Borno,Maiduguri,11.85,13.17,North East
+3194,Hong,Adamawa,Hong,10.23,12.92,North East
+3195,Cattle,Adamawa,Fufore,9.18,12.42,North East
+3196,Lafiya,Adamawa,Lamurde,9.61,11.79,North East
+3197,Hadeja,Jigawa,Hadejia,12.45,10.03,North West
+3198,Bayantasha,Yobe,Damaturu,11.74,11.96,North East
+3199,Jimeta Grain,Adamawa,Demsa,9.28,12.4,North East
+3200,Gulak,Adamawa,Madagali,10.8,13.46,North East
+3201,Gombi New,Borno,Hawul,10.41,12.57,North East
+3202,Bama,Borno,Konduga,11.52,13.69,North East
+6422,Gajiram,Borno,Nganzai,12.49,13.21,North East
+6423,Mafa,Borno,Mafa,11.92,13.6,North East
+6431,Banki,Borno,Konduga,11.54,13.7,North East
+6432,Pulka,Borno,Gwoza,11.23,13.78,North East
+6437,Jajimaji,Yobe,Karasuwa,12.95,10.79,North East
+6438,Biriri,Yobe,Tarmuwa,12.15,11.76,North East
+6439,Damagum,Yobe,Fune,11.68,11.34,North East
+6879,Shani Main Market,Borno,Shani,10.22,12.05,North East
+8019,Abuja,Abuja,Abuja Municipal,9.04,7.48,North Central
+8021,Machina Central,Yobe,Machina,12.92,9.9,North East
+8022,Gadaka new,Yobe,Fika,11.29,11.3,North East
+8361,Rann,Borno,Kala,12.02,14.49,North East
+10645,Gidan Madi,Sokoto,Tangaza,13.5,4.96,North West
+10646,Rabah,Sokoto,Rabah,13.12,5.51,North West
+10647,Bodinga,Sokoto,Bodinga,12.88,5.17,North West
+10648,Wurno,Sokoto,Wurno,13.29,5.42,North West
+10649,Wamako,Sokoto,Wamako,13.04,5.12,North West
+10650,Silame,Sokoto,Silame,12.99,4.82,North West
+10651,Kara,Sokoto,Sokoto North,13.07,5.24,North West
+10652,Bungudu,Zamfara,Bungudu,12.27,6.55,North West
+10653,Talata Mafara,Zamfara,Bakura,12.56,6.06,North West
+10654,Maru,Zamfara,Maru,11.37,6.32,North West
+10655,Gusau,Zamfara,Gusau,12.16,6.67,North West
+10656,Anka,Zamfara,Anka,11.92,5.98,North West
+10657,Gummi,Zamfara,Gummi,11.93,5.14,North West
+10658,Batsari,Katsina,Batsari,12.76,7.25,North West
+10659,Safana,Katsina,Safana,12.41,7.41,North West
+10660,Dutsin Ma,Katsina,Dutsinma,12.44,7.49,North West
+10661,Kurfi,Katsina,Kurfi,12.67,7.48,North West
+10662,Dan Musa,Katsina,Danmusa,12.26,7.33,North West
+10663,Katsina,Katsina,Katsina,12.98,7.62,North West
+10664,Kankara,Katsina,Kankara,11.93,7.41,North West
+10665,Matazu,Katsina,Matazu,12.24,7.67,North West
+10666,Musawa,Katsina,Musawa,12.13,7.67,North West
+10667,Kafur,Katsina,Kafur,11.65,7.65,North West
+10668,Mubi North,Adamawa,Hong,10.38,13.31,North East
+10669,Mubi South,Adamawa,Mubi South,10.19,13.34,North East
+10670,Gombi,Adamawa,Girie,10.17,12.74,North East
+10714,Nangere,Yobe,Nangere,11.86,11.07,North East
+10900,Jimeta,Adamawa,Demsa,9.28,12.46,North East
+10901,Girei,Adamawa,Gombi,9.43,12.48,North East
+10902,Yola,Adamawa,Demsa,9.25,12.44,North East
+10943,Ngelzarma,Yobe,Fune,11.69,11.62,North East

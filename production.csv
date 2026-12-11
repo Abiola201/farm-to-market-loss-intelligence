@@ -1,0 +1,45 @@
+crop,year,production_t,flag_code,data_flag
+Maize,2014,10790600.0,A,Official value
+Maize,2015,9540190.0,A,Official value
+Maize,2016,10532340.0,A,Official value
+Maize,2017,10632299.0,A,Official value
+Maize,2018,10934149.0,A,Official value
+Maize,2019,12598945.0,A,Official value
+Maize,2020,12403300.0,A,Official value
+Maize,2021,12744450.0,A,Official value
+Maize,2022,12948920.0,X,Value from external organization
+Maize,2023,11053000.0,X,Value from external organization
+Maize,2024,11164000.0,X,Value from external organization
+Millet,2014,1846200.0,A,Official value
+Millet,2015,1807810.0,A,Official value
+Millet,2016,1487220.0,A,Official value
+Millet,2017,1528250.0,A,Official value
+Millet,2018,1879340.0,A,Official value
+Millet,2019,1925075.0,A,Official value
+Millet,2020,1905430.0,A,Official value
+Millet,2021,1926950.0,A,Official value
+Millet,2022,1941220.0,X,Value from external organization
+Millet,2023,1559000.0,X,Value from external organization
+Millet,2024,1550000.0,X,Value from external organization
+Rice,2014,6690000.0,A,Official value
+Rice,2015,7573400.0,A,Official value
+Rice,2016,7812200.0,A,Official value
+Rice,2017,7835100.0,A,Official value
+Rice,2018,8403300.0,A,Official value
+Rice,2019,8435510.0,A,Official value
+Rice,2020,8171800.0,A,Official value
+Rice,2021,8342000.0,A,Official value
+Rice,2022,8502000.0,A,Official value
+Rice,2023,8902200.0,A,Official value
+Rice,2024,9129900.0,A,Official value
+Sorghum,2014,6883294.0,A,Official value
+Sorghum,2015,7005025.0,A,Official value
+Sorghum,2016,7556076.0,A,Official value
+Sorghum,2017,6939000.0,A,Official value
+Sorghum,2018,6800000.0,X,Value from external organization
+Sorghum,2019,6665000.0,X,Value from external organization
+Sorghum,2020,6590600.0,A,Official value
+Sorghum,2021,6725500.0,A,Official value
+Sorghum,2022,6806370.0,X,Value from external organization
+Sorghum,2023,6402000.0,X,Value from external organization
+Sorghum,2024,6500000.0,X,Value from external organization

@@ -1,0 +1,33 @@
+crop,stage,loss_pct,stage_order,stage_note,crop_total_loss_pct
+Maize,Harvesting/field drying,6.42,1,,17.54
+Maize,Further drying,4.0,2,,17.54
+Maize,Threshing and Shelling,1.32,3,,17.54
+Maize,Winnowing,,4,Not applicable / not estimated for this crop,17.54
+Maize,Transport from field,2.37264,5,,17.54
+Maize,Household-level storage,4.7181,6,,17.54
+Maize,Transport to market,0.0,7,"APHLIS value is 0 (assumption, not evidence of no loss)",17.54
+Maize,Market storage,0.0,8,"APHLIS value is 0 (assumption, not evidence of no loss)",17.54
+Millet,Harvesting/field drying,3.5,1,,9.79
+Millet,Further drying,,2,Not applicable / not estimated for this crop,9.79
+Millet,Threshing and Shelling,2.0,3,,9.79
+Millet,Winnowing,1.31947,4,,9.79
+Millet,Transport from field,2.5,5,,9.79
+Millet,Household-level storage,0.85199,6,,9.79
+Millet,Transport to market,0.0,7,"APHLIS value is 0 (assumption, not evidence of no loss)",9.79
+Millet,Market storage,0.0,8,"APHLIS value is 0 (assumption, not evidence of no loss)",9.79
+Rice,Harvesting/field drying,4.40333,1,,11.68
+Rice,Further drying,,2,Not applicable / not estimated for this crop,11.68
+Rice,Threshing and Shelling,3.13714,3,,11.68
+Rice,Winnowing,2.5,4,,11.68
+Rice,Transport from field,1.25,5,,11.68
+Rice,Household-level storage,0.93453,6,,11.68
+Rice,Transport to market,0.0,7,"APHLIS value is 0 (assumption, not evidence of no loss)",11.68
+Rice,Market storage,0.0,8,"APHLIS value is 0 (assumption, not evidence of no loss)",11.68
+Sorghum,Harvesting/field drying,4.55,1,,12.32
+Sorghum,Further drying,,2,Not applicable / not estimated for this crop,12.32
+Sorghum,Threshing and Shelling,3.6,3,,12.32
+Sorghum,Winnowing,0.0,4,,12.32
+Sorghum,Transport from field,2.16667,5,,12.32
+Sorghum,Household-level storage,2.60447,6,,12.32
+Sorghum,Transport to market,0.0,7,"APHLIS value is 0 (assumption, not evidence of no loss)",12.32
+Sorghum,Market storage,0.0,8,"APHLIS value is 0 (assumption, not evidence of no loss)",12.32

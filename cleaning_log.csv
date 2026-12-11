@@ -1,0 +1,17 @@
+Table,Step,Rows_before,Rows_after,Note
+states,Built state-to-zone lookup,0,37,36 states + FCT (as Abuja); zones assigned by standard six geopolitical zones
+production,Combined maize/millet/sorghum file with Rice rows from the other FAOSTAT file,44,44,"Dropped chickens, goats, eggs, onions, tomato, pepper, palm oil, yams, sweet potatoes (not used)"
+production,Renamed 'Maize (corn)' to 'Maize'; kept FAOSTAT flag,44,44,"Flags: A official, X external organisation"
+aphlis_state_losses,"Unpivoted crops to rows, appended 2021 and 2022 (semicolon-delimited)",296,296,Dropped empty Wheat/Barley/Fonio/Oats/Teff columns; units are tonnes
+aphlis_state_losses,Renamed 'Abuja Federal Capital Territory' to 'Abuja',296,296,Matches markets file
+aphlis_state_losses,Added zero_loss_flag,296,296,"53 zero rows kept; zero may mean crop not grown/not estimated, not 'no loss'"
+aphlis_stage_losses,"Unpivoted 8 stages to rows (2021, national)",32,32,"Blanks kept as null. Compounded totals: Maize 17.54%, Millet 9.79%, Rice 11.68%, Sorghum 12.32% (match APHLIS state-level totals)"
+fao_loss_records,Filtered to Nigeria and Maize/Rice/Millet/Sorghum,31465,548,"Source file has 31,465 rows across 159 countries"
+fao_loss_records,"Trimmed text, standardised stage names, blank stage -> 'Not recorded', added evidence_type",548,548,121 field/survey records vs 427 modelled (mostly APHLIS: do not count as independent evidence)
+fao_loss_records,Flagged records with a cause,548,548,"Only 32 rows have cause_of_loss; many values are stage labels, not true causes"
+markets,"Removed stray comma ('Mubi South,'), trimmed text, added zone, validated coordinates",118,118,All 118 market IDs unique; coordinates inside Nigeria
+prices,Filtered to 6 cereal series matching APHLIS crops,91216,18444,"Maize (white/yellow), Rice (local), Millet, Sorghum (white/brown); other foods dropped"
+prices,Converted all prices to naira and USD per kg (price / kg in unit),18444,18444,"Units were KG, 2.6 KG, 2.7 KG, 50 KG, 100 KG"
+prices,Flagged unit_check,18444,18444,574 millet wholesale 'KG' rows flagged for review; exclude from trend charts unless verified
+prices,Checked: no duplicates on date/market/crop/variety/type; every market_id in markets; states agree,18444,18444,"Retail and wholesale are separate series; price_flag 'aggregate' = derived, not observed"
+fuel_prices,Split petrol and diesel retail prices from the price file (transport-cost context),91216,3166,Diesel ends Jan 2023; no actual freight costs exist in these datasets
