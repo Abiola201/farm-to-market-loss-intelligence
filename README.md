@@ -39,7 +39,7 @@ The project follows four cereals from production to price and answers ten questi
 
 ## Data Cleaning & Transformation
 
-Raw downloads were reshaped into eight clean tables. Every step is recorded in [`data/clean/cleaning_log.csv`](data/clean/cleaning_log.csv).
+Raw downloads were reshaped into eight clean tables. Every step is recorded in [`data/cleaning_log.csv`](data/cleaning_log.csv).
 
 **Prices:** 91,216 rows cut to 18,444 cereal rows; bag and pack prices converted to naira and US dollars per kg; 574 doubtful millet rows flagged.
 ![Prices raw vs clean](images/1_prices_raw_vs_clean.png)
