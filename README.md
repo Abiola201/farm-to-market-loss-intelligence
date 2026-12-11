@@ -112,12 +112,42 @@ farm-to-market-loss-intelligence/
     ├── verify.sql
     └── analysis.sql
 ```
+
 ## How to Reproduce
 
-1. Create a PostgreSQL database called `farm_to_market`.
-2. **Important:** The table creation script drops existing project tables before recreating them. Back up any data you need before running it.
-3. Run the SQL scripts in the correct order, following the instructions in each script.
-4. Open `dashboard/Farm-to-Market%20Loss%20Intelligence.pbix` in Power BI Desktop. The data is stored in the file; to refresh from your own database, point the queries at `farm_to_market`.
+### Requirements
+- PostgreSQL 16
+- pgAdmin 4 or PostgreSQL command-line tools (`psql`)
+- Power BI Desktop
+
+### Steps
+
+1. Clone or download this repository.
+2. Create a PostgreSQL database named `farm_to_market`.
+3. Open a terminal in the repository's `sql` folder.
+4. Run the table creation script:
+
+   ```bash
+   psql -d farm_to_market -f create_tables.sql
+   ```
+
+5. Load the CSV datasets:
+
+   ```bash
+   psql -d farm_to_market -f load_data.sql
+   ```
+
+6. Verify the imported records:
+
+   ```bash
+   psql -d farm_to_market -f verify.sql
+   ```
+
+7. Open `analysis.sql` in pgAdmin and run each query block separately.
+
+8. Open `dashboard/Farm-to-Market Loss Intelligence.pbix` in Power BI Desktop. The data is stored in the file. To refresh from your own database, configure the data source to connect to `farm_to_market`.
+
+**Important:** The `create_tables.sql` script drops existing project tables before recreating them. Back up any data you need before running it.
 
 
 ## Author
