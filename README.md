@@ -43,13 +43,11 @@ The project follows four cereals from production to price and answers ten questi
 Raw downloads were reshaped into eight clean tables. Every step is recorded in [`data/cleaning_log.csv`](data/cleaning_log.csv).
 
 **Prices:** 91,216 rows cut to 18,444 cereal rows; bag and pack prices converted to naira and US dollars per kg; 574 doubtful millet rows flagged.
-![Prices raw vs clean](images/1_prices_raw_vs_clean.png)
 
 **APHLIS state losses:** wide layout turned into one row per state, crop and year; empty crops dropped; zero values flagged.
-![APHLIS raw vs clean](images/2_aphlis_raw_vs_clean.png)
 
 **FAO loss records:** 31,465 world rows cut to 548 Nigerian cereal rows; each row labelled modelled or field evidence; rows with a stated cause flagged.
-![FAO loss raw vs clean](images/3_fao_loss_raw_vs_clean.png)
+
 
 ## Analysis
 
