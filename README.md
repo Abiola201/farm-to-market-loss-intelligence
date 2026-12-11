@@ -1,0 +1,102 @@
+# Farm-to-Market Loss Intelligence: Nigerian Cereals
+
+![Logo](images/Farm_to_Market_Logo.png)
+
+**Where is food lost between the Nigerian farm and the market, and what are those losses worth?**
+A PostgreSQL analysis and 4-page Power BI dashboard on maize, rice, sorghum and millet, built entirely from public data.
+
+## Executive Summary
+
+Nigeria's four main cereals lose an estimated **12.8%** of their harvest on average between field and market, worth about **₦1,055 billion** in 2021 at wholesale prices.
+
+- **Production:** 28.34 million tonnes in 2024, up 8.1% from 2014. Rice grew 36.5%; sorghum fell 5.6% and millet 16.0%.
+- **Highest loss:** maize loses 17.5% (sorghum 12.3%, rice 11.7%, millet 9.8%) and accounts for 53% of the 4.23 million tonnes lost in 2021.
+- **Biggest stage:** harvesting and field drying is the largest modelled loss for all four crops (3.5% to 6.4%).
+- **Storage:** 46 of 121 field loss measurements come from storage. Median loss was 0.5% in improved bags (5 records) against 8.5% in granaries and 10.0% in rooms. Samples are small, so this is a signal, not proof.
+- **Prices:** in 2022 retail (₦240.0/kg) was only 5.4% above wholesale (₦227.7/kg).
+- **Prize:** a 20% cut in losses would be worth about ₦211 billion a year.
+
+## Dashboard
+
+| Overview | Where Losses Happen |
+| --- | --- |
+| ![Overview](images/Overview_farm_to_market.png) | ![Where Losses Happen](images/Where_Losses_Happen.png) |
+
+| Prices & Transport | Economic Impact |
+| --- | --- |
+| ![Prices and Transport](images/Price__Transport.png) | ![Economic Impact](images/Economic_Impact.png) |
+
+## Project Overview
+
+The project follows four cereals from production to price and answers ten questions: production, loss rates, causes, stages, storage, transport and fuel costs, farmgate/wholesale/retail prices, economic loss, change over time, and ways to reduce losses. No transport or storage records were invented; where the data does not exist, the dashboard says so.
+
+**Tools:** PostgreSQL 16 and pgAdmin 4, Power BI Desktop (DAX, what-if parameter), Excel-readable CSV tables.
+
+## Data Sources
+
+| Source | Used for | Main limit |
+| --- | --- | --- |
+| FAOSTAT crops production | National production, 2014 to 2024 | National only; recent years partly estimated |
+| APHLIS | Modelled post-harvest losses by stage and by state (2021, 2022) | Modelled, not measured; transport to market and market storage set to 0 |
+| FAO Food Loss and Waste Database | 548 Nigerian cereal records (121 field, survey or literature records from 14 sources) | Only 32 records state a cause |
+| WFP food prices and markets | Retail and wholesale cereal prices, 118 markets | Wholesale ends in 2023; mixed units |
+| Fuel prices (from the WFP file) | Petrol and diesel as a transport-cost proxy | Four zones only; no 2024 petrol data |
+
+## Data Cleaning & Transformation
+
+Raw downloads were reshaped into eight clean tables. Every step is recorded in [`data/clean/cleaning_log.csv`](data/clean/cleaning_log.csv).
+
+**Prices:** 91,216 rows cut to 18,444 cereal rows; bag and pack prices converted to naira and US dollars per kg; 574 doubtful millet rows flagged.
+![Prices raw vs clean](images/1_prices_raw_vs_clean.png)
+
+**APHLIS state losses:** wide layout turned into one row per state, crop and year; empty crops dropped; zero values flagged.
+![APHLIS raw vs clean](images/2_aphlis_raw_vs_clean.png)
+
+**FAO loss records:** 31,465 world rows cut to 548 Nigerian cereal rows; each row labelled modelled or field evidence; rows with a stated cause flagged.
+![FAO loss raw vs clean](images/3_fao_loss_raw_vs_clean.png)
+
+## Analysis
+
+- **SQL:** one query block per question in [`sql/06_analysis.sql`](sql/06_analysis.sql), using medians for prices and field-study records only for causes, stages and storage.
+- **Power BI:** a small star-style model (crop, year and state dimensions), DAX measures for production, loss, loss value, price premium and fuel, and a what-if slider for a loss-reduction target.
+
+## Recommendations
+
+1. Target maize first with drying and household-storage support.
+2. Promote and test improved storage bags; confirm with larger trials before scaling.
+3. Support harvest timing, field drying and threshing.
+4. Prioritise the highest-loss states (Niger, Kaduna, Taraba, Bauchi, Gombe).
+5. Measure transport and market-storage losses in the field, because APHLIS assumes zero.
+6. Collect farmgate prices, freight costs and prices for states with no wholesale data.
+
+## Limitations
+
+- Loss figures are APHLIS **modelled estimates**, not field measurements. The fall from 4.23 million tonnes (2021) to 2.96 million (2022) reflects model inputs and is not an improvement.
+- Production is national only; state views use loss tonnes as a proxy.
+- Field evidence is thin: 121 measurements from 14 sources (rice 63, maize 40, sorghum 12, millet 6).
+- Prices are medians across markets, not like-for-like mark-ups. Rice value is indicative (paddy-equivalent loss, milled-rice price).
+- Fuel prices are a proxy for transport cost; no freight, farmgate or distance data exist.
+
+Full write-up: [`docs/Case_Study.pdf`](docs/Case_Study.pdf)
+
+## Repository Structure
+
+```
+├── README.md
+├── images/       dashboard pages and raw-vs-clean pictures
+├── dashboard/    Power BI file (.pbix), PDF export, theme
+├── docs/         case study
+├── data/raw/     downloaded source files
+├── data/clean/   cleaned tables and cleaning log
+└── sql/          table creation, loading, checks, analysis
+```
+
+## How to Reproduce
+
+1. Create a PostgreSQL database called `farm_to_market`.
+2. Run the scripts in `sql/` in order (01 to 06).
+3. Open `dashboard/Farm_to_Market_Loss_Intelligence.pbix` in Power BI Desktop. The data is stored in the file; to refresh from your own database, point the queries at `farm_to_market`.
+
+## Author
+
+Abiola Damilola Mercy · [GitHub: Abiola201](https://github.com/Abiola201)
