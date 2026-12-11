@@ -1,4 +1,3 @@
-```sql
 -- Farm-to-Market Loss Intelligence
 -- Run this script from the sql folder using psql.
 -- CSV files are stored in the ../data folder.
@@ -11,4 +10,4 @@
 \copy fao_loss_records     FROM '../data/fao_loss_records.csv'     WITH (FORMAT csv, HEADER true)
 \copy prices               FROM '../data/prices.csv'               WITH (FORMAT csv, HEADER true)
 \copy fuel_prices          FROM '../data/fuel_prices.csv'          WITH (FORMAT csv, HEADER true)
-```
+
