@@ -26,6 +26,7 @@ Nigeria's four main cereals lose an estimated **12.8%** of their harvest on aver
 The project follows four cereals from production to price and answers ten questions: production, loss rates, causes, stages, storage, transport and fuel costs, farmgate/wholesale/retail prices, economic loss, change over time, and ways to reduce losses. No transport or storage records were invented; where the data does not exist, the dashboard says so.
 
 **Tools:** PostgreSQL 16 and pgAdmin 4, Power BI Desktop (DAX, what-if parameter), Excel-readable CSV tables.
+**Dashboard preview:** [View the full dashboard PDF](dashboard/Farm-to-Market%20Loss%20Intelligence.pdf).
 
 ## Data Sources
 
